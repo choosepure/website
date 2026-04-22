@@ -1,0 +1,140 @@
+{
+  "theme": "Light",
+  "archetype": "1 (Organic & Earthy)",
+  "typography": {
+    "heading_font": "Manrope",
+    "body_font": "Manrope",
+    "scale": {
+      "h1": "text-3xl sm:text-4xl font-bold tracking-tight",
+      "h2": "text-2xl font-bold tracking-tight",
+      "h3": "text-lg font-semibold",
+      "h4": "text-base font-semibold",
+      "body": "text-sm sm:text-base leading-relaxed",
+      "small": "text-xs font-medium tracking-wide"
+    }
+  },
+  "colors": {
+    "primary": "#2D5A27",
+    "primary_hover": "#1E401A",
+    "secondary": "#4A7C43",
+    "background": "#F9F8F6",
+    "surface": "#FFFFFF",
+    "surface_glass": "rgba(255, 255, 255, 0.8)",
+    "text_primary": "#1A1D1A",
+    "text_secondary": "#6B7268",
+    "border": "#E5E4E0",
+    "scores": {
+      "nutriscore_A": "#038141",
+      "nutriscore_B": "#85BB2F",
+      "nutriscore_C": "#FECB02",
+      "nutriscore_D": "#EE8100",
+      "nutriscore_E": "#E63E11",
+      "nova_1": "#00A05A",
+      "nova_2": "#FFC800",
+      "nova_3": "#FF8200",
+      "nova_4": "#FF0000"
+    }
+  },
+  "layout": {
+    "container": "w-full max-w-md mx-auto min-h-screen bg-[#F9F8F6] relative overflow-x-hidden flex flex-col",
+    "spacing": {
+      "section_padding": "p-4 sm:p-6",
+      "card_gap": "gap-4",
+      "element_gap": "gap-2"
+    },
+    "border_radius": {
+      "card": "rounded-2xl",
+      "button": "rounded-full",
+      "badge": "rounded-md",
+      "image": "rounded-xl"
+    },
+    "shadows": {
+      "card": "shadow-sm shadow-black/5",
+      "floating_nav": "shadow-[0_-8px_30px_-15px_rgba(0,0,0,0.1)]",
+      "soft_lift": "shadow-md shadow-black/5"
+    }
+  },
+  "components": {
+    "bottom_nav": {
+      "container_classes": "fixed bottom-0 w-full max-w-md mx-auto bg-white/90 backdrop-blur-xl border-t border-[#E5E4E0] pb-safe pt-2 px-6 flex justify-between items-center z-50",
+      "item_classes": "flex flex-col items-center gap-1 p-2 text-[#6B7268] hover:text-[#2D5A27] transition-colors",
+      "active_item_classes": "text-[#2D5A27]"
+    },
+    "scan_button": {
+      "container_classes": "absolute -top-6 left-1/2 -translate-x-1/2 bg-[#2D5A27] text-white p-4 rounded-full shadow-lg hover:scale-105 transition-transform"
+    },
+    "product_card": {
+      "container_classes": "bg-white p-4 rounded-2xl flex gap-4 items-center border border-[#E5E4E0]/50 shadow-sm",
+      "image_classes": "w-20 h-20 rounded-xl object-cover bg-[#F9F8F6]",
+      "title_classes": "text-base font-semibold text-[#1A1D1A] line-clamp-1",
+      "brand_classes": "text-xs text-[#6B7268]"
+    },
+    "score_badge": {
+      "container_classes": "inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs font-bold text-white",
+      "large_classes": "flex items-center justify-between p-4 rounded-2xl bg-white border border-[#E5E4E0] shadow-sm mb-3"
+    },
+    "scan_overlay": {
+      "container_classes": "absolute inset-0 z-40 bg-black/60",
+      "scanner_frame": "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[280px] h-[280px] border-2 border-white/50 rounded-3xl overflow-hidden",
+      "scanning_line": "absolute top-0 left-0 w-full h-1 bg-[#2D5A27] shadow-[0_0_15px_3px_rgba(45,90,39,0.8)] animate-scan"
+    },
+    "nutrition_table": {
+      "container_classes": "bg-white rounded-2xl border border-[#E5E4E0] overflow-hidden",
+      "row_classes": "flex justify-between p-3 border-b border-[#E5E4E0] last:border-0",
+      "label_classes": "text-sm text-[#6B7268]",
+      "value_classes": "text-sm font-semibold text-[#1A1D1A]"
+    }
+  },
+  "motion": {
+    "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-300",
+    "card_hover": "hover:-translate-y-1 hover:shadow-md transition-all duration-200",
+    "scan_line": "animate-[scan_2s_ease-in-out_infinite] (Requires custom keyframe: @keyframes scan { 0%, 100% { top: 0; } 50% { top: 100%; } })"
+  },
+  "media": {
+    "image_urls": {
+      "demo_product_1": {
+        "url": "https://images.pexels.com/photos/30510828/pexels-photo-30510828.jpeg",
+        "description": "Cashew and Almond Nuts Jar",
+        "category": "product_image"
+      },
+      "demo_product_2": {
+        "url": "https://images.pexels.com/photos/6772232/pexels-photo-6772232.jpeg",
+        "description": "Lemon and chia drink",
+        "category": "product_image"
+      },
+      "demo_product_3": {
+        "url": "https://images.pexels.com/photos/33594363/pexels-photo-33594363.jpeg",
+        "description": "Canned Fish Product",
+        "category": "product_image"
+      },
+      "scan_background": {
+        "url": "https://images.pexels.com/photos/278430/pexels-photo-278430.jpeg",
+        "description": "Scanning barcode with mobile phone",
+        "category": "scan_view_background"
+      }
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "usage": {
+      "Home": "Bottom Nav Home",
+      "Search": "Bottom Nav Search / Header Search",
+      "ScanBarcode": "Central Floating Scan Button",
+      "Clock": "Bottom Nav History",
+      "Heart": "Bottom Nav Favorites / Product Detail Save",
+      "Info": "Score explainer popups",
+      "ChevronLeft": "Back button",
+      "Leaf": "Eco-Score visual helper",
+      "Flame": "Calories icon"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Ensure the layout mimics a mobile app experience by restricting the main app wrapper to `max-w-md mx-auto` and using a fixed bottom navigation bar.",
+    "Use Manrope for all typography to maintain an organic, approachable feel.",
+    "Nutri-Score, NOVA, and Eco-Score must be highly prominent on the Product Details page. Use the specific color codes provided in the 'scores' object.",
+    "For the scanner view, create a mocked camera experience with a semi-transparent black overlay and a clear cutout area with an animated scanning line.",
+    "Data components (Ingredients, Nutrition Facts) should be presented in clean, rounded white cards (`bg-white rounded-2xl`) with subtle borders to stand out from the warm sand background.",
+    "Use the provided image URLs as placeholder content for the recent scans and product detail views. Do not use generic placeholders like via.placeholder.com.",
+    "Add `data-testid` to all interactive elements (e.g., `data-testid='scan-button'`, `data-testid='product-card'`)."
+  ]
+}
